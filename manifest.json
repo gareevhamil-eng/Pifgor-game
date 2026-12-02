@@ -1,0 +1,27 @@
+{
+  "name": "Пифагор — головоломка",
+  "short_name": "Пифагор",
+  "description": "Классическая геометрическая головоломка из 7 фигур. 40 уровней и 3 сложности.",
+  "start_url": "/Pifgor-game/",
+  "scope": "/Pifgor-game/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#667eea",
+  "theme_color": "#667eea",
+  "lang": "ru",
+  "categories": ["games", "puzzle"],
+  "icons": [
+    {
+      "src": "/Pifgor-game/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/Pifgor-game/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
